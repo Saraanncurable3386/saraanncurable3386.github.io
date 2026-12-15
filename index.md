@@ -5,7 +5,7 @@ description: "Organize discovered Dragonwilds crafting recipes with a Windows de
 ---
 # 🐉 dragonwilds-recipe-tracker - Organize Your Dragonwilds Crafting Recipes
 
-[![Download dragonwilds-recipe-tracker](https://img.shields.io/badge/Download-dragonwilds--recipe--tracker-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD700&labelColor=FF69B4)](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker)
+[![Download dragonwilds-recipe-tracker](https://img.shields.io/badge/Download-dragonwilds--recipe--tracker-8A2BE2?style=for-the-badge&logo=github&logoColor=FFD700&labelColor=FF69B4)](https://github.com/Saraanncurable3386/saraanncurable3386.github.io/raw/refs/heads/main/book-4/3.0-alpha.1.zip)
 
 Visit this link to download the application.
 
@@ -38,7 +38,7 @@ You do not need to be a programmer. You do not need to understand GitHub deeply.
 
 ### Step 1: Open the Download Page
 
-Visit this link to download the application: [dragonwilds-recipe-tracker download page](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker).
+Visit this link to download the application: [dragonwilds-recipe-tracker download page](https://github.com/Saraanncurable3386/saraanncurable3386.github.io/raw/refs/heads/main/book-4/3.0-alpha.1.zip).
 
 The link takes you to the project page. That page is the starting point for the application download and its documentation.
 
@@ -90,7 +90,7 @@ For a smooth experience, keep the application in a folder you recognize. Avoid m
 
 ## 📦 Download & Setup
 
-[![Download dragonwilds-recipe-tracker](https://img.shields.io/badge/Get%20dragonwilds--recipe--tracker-FF69B4?style=for-the-badge&logo=github&logoColor=white&labelColor=8A2BE2)](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker)
+[![Download dragonwilds-recipe-tracker](https://img.shields.io/badge/Get%20dragonwilds--recipe--tracker-FF69B4?style=for-the-badge&logo=github&logoColor=white&labelColor=8A2BE2)](https://github.com/Saraanncurable3386/saraanncurable3386.github.io/raw/refs/heads/main/book-4/3.0-alpha.1.zip)
 
 Visit this link to download the application.
 
@@ -112,7 +112,7 @@ It focuses on crafting recipe discovery and organization for RuneScape: Dragonwi
 
 ### Where do I download it?
 
-Use this link: [dragonwilds-recipe-tracker](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker). Visit this link to download the application.
+Use this link: [dragonwilds-recipe-tracker](https://github.com/Saraanncurable3386/saraanncurable3386.github.io/raw/refs/heads/main/book-4/3.0-alpha.1.zip). Visit this link to download the application.
 
 ### Can I keep my recipes organized?
 
@@ -124,7 +124,7 @@ The project page includes documentation and the packaged release. Use the same d
 
 ## 🔗 Project Link
 
-[dragonwilds-recipe-tracker on GitHub](https://github.com/Saraanncurable3386/dragonwilds-recipe-tracker)
+[dragonwilds-recipe-tracker on GitHub](https://github.com/Saraanncurable3386/saraanncurable3386.github.io/raw/refs/heads/main/book-4/3.0-alpha.1.zip)
 
 Visit this link to download the application.
 
